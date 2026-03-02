@@ -12,7 +12,7 @@ function Hero() {
 
           <h1 className="text-5xl md:text-6xl font-extrabold mb-4">
             <span className="bg-gradient-to-r from-cyan-400 via-purple-500 to-pink-500 bg-clip-text text-transparent">
-              Velmurugan Rajendran
+              Maheswari Rajendran
             </span>
           </h1>
 

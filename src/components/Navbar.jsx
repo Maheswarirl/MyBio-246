@@ -4,7 +4,7 @@ function Navbar() {
       <div className="max-w-6xl mx-auto flex justify-between items-center p-4">
         
         <h1 className="text-xl font-bold bg-gradient-to-r from-cyan-400 to-purple-500 bg-clip-text text-transparent">
-          Velmurugan R
+          Maheswari R
         </h1>
 
         <div className="space-x-6 hidden md:block text-gray-300">

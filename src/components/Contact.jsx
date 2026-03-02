@@ -14,21 +14,21 @@ function Contact() {
         <div className="flex flex-wrap justify-center gap-6">
 
           <a
-            href="tel:+916374311672"
+            href="tel:+916374048273"
             className="px-8 py-3 rounded-full bg-gradient-to-r from-cyan-500 to-purple-600 hover:scale-105 transition duration-300 shadow-lg shadow-purple-700/40"
           >
             📞 Call Me
           </a>
 
           <a
-            href="mailto:velmuruganrajendran1@gmail.com"
+            href="mailto:maheswarirajendranrl@gmail.com"
             className="px-8 py-3 rounded-full border border-purple-500 hover:bg-purple-600 transition duration-300"
           >
             📧 Email Me
           </a>
 
           <a
-            href="https://www.linkedin.com/in/velmurugan-raj14/"
+            href="https://www.linkedin.com/in/maheswri-rl/"
             target="_blank"
             className="px-8 py-3 rounded-full border border-cyan-400 hover:bg-cyan-500 hover:text-black transition duration-300"
           >
@@ -36,7 +36,7 @@ function Contact() {
           </a>
 
           <a
-            href="https://wa.me/916374311672"
+            href="https://wa.me/916374048273"
             target="_blank"
             className="px-8 py-3 rounded-full border border-green-500 hover:bg-green-500 hover:text-black transition duration-300"
           >

@@ -18,11 +18,11 @@ function Experience() {
             <div className="bg-white/5 backdrop-blur-md border border-purple-800 rounded-2xl p-8 hover:scale-105 transition duration-300 group-hover:border-cyan-400">
 
               <h3 className="text-2xl font-semibold text-cyan-400">
-                Software Engineer — Digylax Pvt Ltd
+                Software Engineer — Free Launcher
               </h3>
 
               <p className="text-gray-400 mb-6">
-                September 2024 – Present | Coimbatore, India
+                June 2025 – Present | Coimbatore, India
               </p>
 
               <ul className="space-y-3 text-gray-300">

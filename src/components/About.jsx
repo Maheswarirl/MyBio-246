@@ -13,7 +13,7 @@ function About() {
           <div className="bg-white/5 backdrop-blur-lg border border-purple-800 rounded-3xl p-10 hover:scale-105 transition duration-300">
 
             <p className="text-gray-300 leading-8 mb-6">
-              I’m a passionate Full Stack Software Engineer with 1.6+ years of
+              I’m a Aspiring Full Stack Software Engineer with 1 years of
               experience building scalable enterprise applications using
               <span className="text-cyan-400"> Java, Spring Boot, Angular & React</span>.
             </p>
@@ -35,7 +35,7 @@ function About() {
           <div className="space-y-6">
 
             <div className="bg-white/5 backdrop-blur-lg border border-purple-800 rounded-2xl p-6 hover:border-cyan-400 transition">
-              ⚡ 1.6+ Years Industry Experience
+              ⚡ 1+ Years Self Learning Experience
             </div>
 
             <div className="bg-white/5 backdrop-blur-lg border border-purple-800 rounded-2xl p-6 hover:border-cyan-400 transition">
